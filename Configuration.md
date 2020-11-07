@@ -2,7 +2,6 @@
 
 #### Select CDN method to import the view file.
 ```html
-<!--CDN-->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/flask-state.min.css">
 <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
 <script type="text/javascript">
@@ -34,14 +33,15 @@ flask_state.init_app(app, interval=60, log_instance=custom_logger)
 
 #### Custom binding triggers the object of the window.
 ```javascript
-/* When the initialization plug-in does not pass in an object, the plug-in will automatically create a right-hand suspension ball */
-/* Note: all pages share a plug-in instance. Calling init() method multiple times will only trigger plug-in events for new object binding */
+/* When the initialization plug-in does not pass in an object, the plug-in will automatically create a right-hand suspension ball
+   Note: all pages share a plug-in instance. Calling init() method multiple times will only trigger plug-in events for new object binding */
 flaskState.init();
 ```
 
 #### Select the language in which the plug-in is displayed, now support en, zh.
 ```html
 <!--Note: the language file imported through the tag must be after the plug-in is imported-->
+<!-- CDN -->
 <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
 <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/zh.js"></script>
 <script type="text/javascript">
@@ -49,6 +49,7 @@ flaskState.init();
 </script>
 ```
 ```javascript
+/* webpack */
 import {init} from 'flask-state';
 import {zh} from 'flask-state/i18n.js';
 init({lang:zh});
