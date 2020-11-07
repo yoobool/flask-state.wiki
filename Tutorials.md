@@ -89,7 +89,7 @@ Records the state of the machine every 60 seconds by default. Custom time interv
 import flask_state
 
 app.config['SQLALCHEMY_BINDS'] = {flask_state.DEFAULT_BIND_SQLITE: 'sqlite:///path'}
-// Pass the custom time into the init method
+# Pass the custom time into the init method
 custom_interval = 120
 flask_state.init(app, interval=custom_interval)
 ```
