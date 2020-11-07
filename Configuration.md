@@ -1,6 +1,6 @@
-### You can customize some configuration optionally.
+### Customize some configuration optionally.
 
-#### Select CDN method to import the view file.
+#### Use CDN.
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/flask-state.min.css">
 <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
@@ -9,7 +9,7 @@
 </script>
 ```
 
-#### Configure redis connection.
+#### Configure Redis connection.
 ```python
 app.config['REDIS_CONF'] = {'REDIS_STATUS': True, 'REDIS_HOST': '192.168.1.1', 'REDIS_PORT':16380, 'REDIS_PASSWORD': 'psw'}
 ```
