@@ -11,6 +11,10 @@ Flask-State is a lightweight chart plugin to show machine state.
 ### Install Dependencies
 
 * **Install via [pip](https://pip.pypa.io/en/stable/quickstart/)**
+```
+pip3 install flask-state
+```
+* **Visualization plugin dependencies**
 
 Use [jsDelivr](https://www.jsdelivr.com/package/npm/flask-state) CDN to import the Flask-State file.
 ```html
