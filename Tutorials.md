@@ -23,8 +23,8 @@ Use [jsDelivr](https://www.jsdelivr.com/package/npm/flask-state) CDN to import t
 <head>
     <meta charset="utf-8">
     <!-- Import the Flask-State file -->
-    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/umd/flask-state.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/umd/flask-state.min.js"></script>
 </head>
 ```
 
@@ -80,7 +80,7 @@ Below is the complete code:
 ```
 Run ```app.py``` now, Open ```http://127.0.0.1:5000/helloworld``` by using browser, Flask-State is already running!
 
-![](https://cdn.jsdelivr.net/gh/yoobool/flask-state@1.0.3/examples/static/flask_state.png)
+![](https://cdn.jsdelivr.net/gh/yoobool/flask-state@1.0.4/examples/static/flask_state.png)
 
 
 ## Configuration
