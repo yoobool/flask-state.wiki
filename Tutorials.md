@@ -2,7 +2,7 @@
 
 Flask-State is a lightweight chart plugin to show machine state.
 
-* Monitoring indicators: CPU, Memory, Disk usage, LoadAVG, Boot time.
+* Monitoring indicators: CPU, Memory, Disk Usage, LoadAVG, Uptime.
 * Extensible: It has rich options for extended functions, including redis monitoring, user authentication, custom logging, i18n and etc.
 * Stable: Lightweight dependencies, meanwhile solving multi-progress concurrency problems (if you use [gunicorn](https://gunicorn.org/)).
 
