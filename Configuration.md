@@ -2,8 +2,8 @@
 
 #### Use CDN.
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/flask-state.min.css">
-<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/flask-state.min.css">
+<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/umd/flask-state.min.js"></script>
 <script type="text/javascript">
     flaskState.init({dom:document.getElementById('test')});
 </script>
@@ -41,8 +41,8 @@ flaskState.init();
 ```html
 <!--Note: the language pack must be loaded after the introduction of the Flask-State main file -->
 <!-- CDN -->
-<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/flask-state.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.3/packages/umd/zh.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/umd/flask-state.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.4/packages/umd/zh.js"></script>
 <script type="text/javascript">
     flaskState.init({lang:flaskState.zh});
 </script>
