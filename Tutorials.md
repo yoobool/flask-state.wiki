@@ -129,7 +129,7 @@ Flask-State currently supports three languages, including **English, Simplified 
 <html>
 <head>
     <meta charset="utf-8">
-    <title>ECharts</title>
+    <title>Flask-State</title>
     <!-- including Flask-State file -->
     <script src="flask-state.min.js"></script>
     <!-- Load language pack after import the Flask-State -->
