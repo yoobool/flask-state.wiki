@@ -11,24 +11,28 @@ Flask-State is a lightweight chart plugin to show machine state.
 ### Install Dependencies
 
 * **Install via [pip](https://pip.pypa.io/en/stable/quickstart/)**
+
 ```
 pip3 install flask-state
 ```
+
 * **Visualization plugin dependencies**
 
 Use [jsDelivr](https://www.jsdelivr.com/package/npm/flask-state) CDN to import the Flask-State file.
+
 ```html
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
     <!-- Import the Flask-State file -->
-    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.5/packages/umd/flask-state.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.5/packages/flask-state.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.5/packages/umd/flask-state.min.js"></script>
 </head>
 ```
 
 ### Initialization
+
 ```python
 # app.py
 from flask import Flask
@@ -43,8 +47,8 @@ app.config['SQLALCHEMY_BINDS'] = {flask_state.DEFAULT_BIND_SQLITE: 'sqlite:///pa
 flask_state.init_app(app)
 
 # After setting up the route,you can display data!
-@app.route('/helloworld')
-def hello:
+@app.route('/')
+def hello():
     return render_template('index.html')
 
 if __name__ == '__main__':
@@ -52,12 +56,14 @@ if __name__ == '__main__':
 ```
 
 ### Display Flask-State
+
 Example of initializing via Flask-State's `init` method. You can open the Flask-State window, by click on the DOM element bound to the method.
 
 Below is the complete code:
+
 ```html
 <!DOCTYPE html>
-<!-- templates/index.html>
+<!-- templates/index.html -->
 <html>
 <head>
     <meta charset="utf-8">
@@ -78,7 +84,8 @@ Below is the complete code:
 </body>
 </html>
 ```
-Run ```app.py``` now, Open ```http://127.0.0.1:5000/helloworld``` by using browser, Flask-State is already running!
+
+Run ```app.py``` now, Open ```http://127.0.0.1:5000``` by using browser, Flask-State is already running!
 
 ![](https://cdn.jsdelivr.net/gh/yoobool/flask-state@1.0.5/examples/static/flask_state.png)
 
@@ -95,7 +102,7 @@ import flask_state
 app.config['SQLALCHEMY_BINDS'] = {flask_state.DEFAULT_BIND_SQLITE: 'sqlite:///path'}
 # Pass the custom time into the init method
 custom_interval = 120
-flask_state.init(app, interval=custom_interval)
+flask_state.init_app(app, interval=custom_interval)
 ```
 
 ### Redis Monitor
@@ -178,6 +185,7 @@ Records that ranges from 1, 3, 7 or 30 days is queryable in current Flask-State 
 **If you need to view more data, please make a data backup in time.**
 
 ### Multiprocessing
+
 When running multiple instances of Flask on the same server (For example using Gunicorn). In order to avoid the concurrency problem of Flask-State recording state, we introduced an external lock setting. 
 
 **Only the process that obtains the lock resource has the permission to read and write the database. At the same time, the process that has acquired the lock resource will print out its PID.**
@@ -194,17 +202,3 @@ After enabling, in each read and write operation, Flask-State will perform user 
 - [ ] Make Flask-State mobile-friendly.
 - [ ] Set up collect frequency via Cron expression.
 - [ ] Add more extended service monitoring.
-
-
-
-
-
-
-
-
-
-
-
-
-
-</html>
