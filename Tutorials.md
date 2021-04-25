@@ -2,9 +2,10 @@
 
 Flask-State is a lightweight chart plugin to show machine state.
 
-* Monitoring indicators: CPU, Memory, Disk Usage, LoadAVG, Uptime.
-* Extensible: It has rich options for extended functions, including redis monitoring, user authentication, custom logging, i18n and etc.
-* Stable: Lightweight dependencies, meanwhile solving multi-progress concurrency problems (if you use [gunicorn](https://gunicorn.org/)).
+* Monitoring indicators: CPU, memory, disk usage, disk IO, Network IO, LoadAVG and boot time.
+* Extensible: Offers rich customization options, including redis monitoring, user authentication, custom logging, i18n and etc.
+* Stable: Solves multiprocessing concurrency problems (if you use [gunicorn](https://gunicorn.org/))
+built on top of lightweight dependencies.
 
 ## Quickstart
 
@@ -12,7 +13,7 @@ Flask-State is a lightweight chart plugin to show machine state.
 
 * **Install via [pip](https://pip.pypa.io/en/stable/quickstart/)**
 
-```
+```bash
 pip3 install flask-state
 ```
 
@@ -26,8 +27,8 @@ Use [jsDelivr](https://www.jsdelivr.com/package/npm/flask-state) CDN to import t
 <head>
     <meta charset="utf-8">
     <!-- Import the Flask-State file -->
-    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.5/packages/flask-state.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.0.5/packages/umd/flask-state.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.1.2/packages/flask-state.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/gh/yoobool/flask-state@v1.1.2/packages/umd/flask-state.min.js"></script>
 </head>
 ```
 
@@ -87,7 +88,7 @@ Below is the complete code:
 
 Run ```app.py``` now, Open ```http://127.0.0.1:5000``` by using browser, Flask-State is already running!
 
-![](https://cdn.jsdelivr.net/gh/yoobool/flask-state@1.0.5/examples/static/flask_state.png)
+![](https://cdn.jsdelivr.net/gh/yoobool/flask-state@1.1.2/examples/static/flask_state.png)
 
 
 ## Configuration
